@@ -1,4 +1,4 @@
-<img src="https://github.com/hotchk155/arpie/blob/master/docs/images/Dsc01841.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02149.jpg?raw=true">
 When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
 
 Lets solder resistors R1, and R2. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
@@ -94,5 +94,4 @@ Fit the battery holder, passing the three M2.5 bolts through the holes in the ba
 
 
 Fit nuts to the bolts and tighten before soldering the battery connections and trimming the legs
-
 
