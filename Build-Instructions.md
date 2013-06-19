@@ -1,19 +1,65 @@
+First lets get familiar with the PCB.. this is the top side
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02149.jpg?raw=true">
+
+This is the bottom side. In general we'll be doing all our soldering on the bottom side of the board, and the components will sit on the top side. 
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02150.jpg?raw=true">
+
+When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
+
+So let's start by soldering resistors R1, and R2. These are 220 ohm resistors which have a colour code of red-red-brown. Lets start by bending the legs as shown
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02153.jpg?raw=true">
+
+Pass the legs of the two resistors through the holes in the board marked R1 and R2 as shown (Resistors do not have a specific polarity and can be soldered "either way round"). 
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02159.jpg?raw=true">
+
+Push the resistor flush to the board and bend the legs out slightly to hold it in place while you turn the board over to solder them.
+
+
+Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin bright silvery coating on the tip. 
+
+Bring the tip of the iron to where the leg of the resistor emerges from the hole and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
+
+Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02160.jpg?raw=true">
+
+Once soldered, cut the legs nice and short. Take care not to damage the solder joint when cutting away the excess component leg wire
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02161.jpg?raw=true">
+
+The result should look something like this. The resistors are flush to the board with no kinks in the legs, and a little solder has been drawn through the holes
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02162.jpg?raw=true">
+
+Repeat the process with the other resistors. 
+* R4, R8 - 1 kOhm (brown-black-red code) resistor
+* R3, R5, R6, R7 - 10 kOhm (brown-black-orange code ) resistor
+
+The board should now look something like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02163.jpg?raw=true">
+
+Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins and trim the legs
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02164.jpg?raw=true">
+
+Add the rectifier diode D1 as shown
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02167.jpg?raw=true">
+
+Now lets got on and solder some switches... we have a lot of these to get through (Thirty-seven!). Start by placing the top row of switches into their holes as shown. Press them firmly down to the board.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02171.jpg?raw=true">
+
+Turn the board over and place on a level surface so that the switches are pushed flat to the board. Solder JUST TWO CORNER PINS of each switch to begin with. This will let us adjust the position if we find any are crooked.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02172.jpg?raw=true">
+
+Hold up the board to check along the line of switches, making sure they are all straight and levelled to the board. If any are out of alignment, reheat the solder joints and adjust them.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02174.jpg?raw=true">
+
+Finally solder the remaining two pins of each switch in the first row. Do the same for the second and third rows, taking care to keep them aligned and flat to the board.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02175.jpg?raw=true">
+
+Now we will solder on the LEDs. These parts have a polarity (meaning that they only work one way around) so we need to be careful to get this right. On each LED the LONG leg is the (+) terminal, called the ANODE. The shorter leg is the (-) terminal, called the CATHODE. The cathode is also marked with a "flat" on the edge of the domed lens, although this can sometimes be difficult to see.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02176.jpg?raw=true">
+
+Locate the holes for the LEDs. The symbol on the board marks the (-) cathode flat edge. Please see the photo below for the polarity of each LED, noting that they are they are located the opposite way around to each other (one has + on the top, the other has + on the bottom). I recommend using the red LED for steady power indicator and the brighter blue LED (with the white lens) for the flashing activity indicator.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02182.jpg?raw=true">
+
+
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02185.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02186.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02187.jpg?raw=true">
@@ -39,29 +85,11 @@
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02232.jpg?raw=true">
 
 
-When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
-
-Lets solder resistors R1, and R2. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
-Lets start by separating the four resistors from their tape and bending the legs as shown
 
 
-Pass the legs of the two resistors through the holes in the board marked R1 and R2 as shown (Resistors do not have a specific polarity and can be soldered "either way round"). 
 
 
-Push the resistor flush to the board and bend the legs out slightly to hold it in place while you turn the board over to solder them.
 
-
-Before you start soldering, make sure the tip of your iron is clean and up to temperature. Melt a little solder on to the tip to "tin" it. Use a soldering sponge or wire wool tip cleaner to remove excess solder leaving a thin bright silvery coating on the tip. 
-
-Bring the tip of the iron to where the leg of the resistor emerges from the hole and, at the same time, bring the end of your solder wire to where the iron tip,resistor leg, and PCB hole all meet each other. Don't melt the solder directly on to the tip of the iron but rather melt it at the point where the iron tip touches the component leg. This should not longer than about 2-3 seconds. After applying the solder, remove the solder wire and continue to apply heat to the joint for about 1 second. You should see that the molten solder gets "sucked" into the plated PCB hole, forming a good  connection. Now remove heat and allow the joint to cool naturally for a few seconds (don't blow on it). The final joint should be bright and shiny, not dull or grey.
-
-Use your wire wool tip cleaner or sponge to keep the tip of the iron clean. Clean excess solder from the tip every time you make a solder joint and re-tin it frequently. A clean, well tinned tip is the key to making good consistent solder joints.
-
-Lets continue solder all the resistors that are fitted flat to the board. These are 
-* R1, R2, R3, R4 - 220 Ohm (red-red-brown code) resistor
-* R5, R6, R7, R8 - 1.5 kOhm (brown-green-red code) resistor
-* R9, R10 - 10 kOhm (brown-black-orange code ) resistor
-* R11, R12, R19, R20 - 1 kOhm (brown-black-red code) resistor
 
 Your board should now look like this
 
@@ -76,8 +104,6 @@ The diodes have a tiny orange and black glass package. There is a black stripe o
 Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" code. 
 
 
-
-Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins.
 
 
 Now we will solder the diagnostic LEDs (LED1, LED2, LED3) to the board. I used green LEDs on the base board  and red LEDs on the control surface but feel free to mix and match the red and green LEDs as you like (but I advise against mixing them with the blue LEDs since those have quite different characteristics).
@@ -134,4 +160,3 @@ Fit the battery holder, passing the three M2.5 bolts through the holes in the ba
 
 
 Fit nuts to the bolts and tighten before soldering the battery connections and trimming the legs
-
