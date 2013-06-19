@@ -1,4 +1,44 @@
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02149.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02150.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02153.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02159.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02160.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02161.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02162.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02163.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02164.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02167.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02171.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02172.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02174.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02175.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02176.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02182.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02185.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02186.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02187.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02189.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02191.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02194.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02195.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02200.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02203.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02204.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02206.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02207.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02209.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02211.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02213.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02218.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02220.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02222.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02223.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02224.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02226.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02228.jpg?raw=true">
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02232.jpg?raw=true">
+
+
 When soldering a PCB, it generally helps to solder lower height components first. This stops the taller components getting in the way while we are working, and it lets us hold components in place for soldering by turning the board upside down on a flat surface and letting gravity be our third hand!
 
 Lets solder resistors R1, and R2. These are 220 ohm resistors which have a colour code of red-red-brown. In your kit the tape holding each set of resistors has been labelled with the resistor value.
