@@ -39,37 +39,28 @@ Now lets add the 1N4148 small signal diodes (all sixteen of them!). Unlike resis
 The diodes have a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/DSC02167.JPG?raw=true">
 
-
-
-
-
-
-
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins and trim the legs
-
-Your board should now look like this
-
-
-
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02171.jpg?raw=true">
 
-
-D1 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
-
-Now lets got on and solder some switches... we have a lot of these to get through (Thirty-seven!). Start by placing the top row of switches into their holes as shown. Press them firmly down to the board.
+Now add rectifier diode D1
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02172.jpg?raw=true">
 
-Turn the board over and place on a level surface so that the switches are pushed flat to the board. Solder JUST TWO CORNER PINS of each switch to begin with. This will let us adjust the position if we find any are crooked.
+Now lets got on and solder some switches... we have a lot of these to get through (Thirty-seven!). Start by placing the top row of switches into their holes as shown. Press them firmly down to the board.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02174.jpg?raw=true">
 
-Hold up the board to check along the line of switches, making sure they are all straight and levelled to the board. If any are out of alignment, reheat the solder joints and adjust them.
+Turn the board over and place on a level surface so that the switches are pushed flat to the board. Solder JUST TWO CORNER PINS of each switch to begin with. This will let us adjust the position if we find any are crooked.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02175.jpg?raw=true">
 
-Finally solder the remaining two pins of each switch in the first row. Do the same for the second and third rows, taking care to keep them aligned and flat to the board.
+Hold up the board to check along the line of switches, making sure they are all straight and levelled to the board. If any are out of alignment, reheat the solder joints and adjust them.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02176.jpg?raw=true">
 
-Now we will solder on the LEDs. These parts have a polarity (meaning that they only work one way around) so we need to be careful to get this right. On each LED the LONG leg is the (+) terminal, called the ANODE. The shorter leg is the (-) terminal, called the CATHODE. The cathode is also marked with a "flat" on the edge of the domed lens, although this can sometimes be difficult to see.
+Finally solder the remaining two pins of each switch in the first row. Do the same for the second and third rows, taking care to keep them aligned and flat to the board. Solder the five 100nF ceramic capacitors (C1, C2, C3, C4, C7) and the "mode" switch
+
+Your board should now look like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02182.jpg?raw=true">
+
+Now we will solder on the LEDs. These parts have a polarity (meaning that they only work one way around) so we need to be careful to get this right. On each LED the LONG leg is the (+) terminal, called the ANODE. The shorter leg is the (-) terminal, called the CATHODE. The cathode is also marked with a "flat" on the edge of the domed lens, although this can sometimes be difficult to see.
+
 
 Locate the holes for the LEDs. The symbol on the board marks the (-) cathode flat edge. Please see the photo below for the polarity of each LED, noting that they are they are located the opposite way around to each other (one has + on the top, the other has + on the bottom). I recommend using the red LED for steady power indicator and the brighter blue LED (with the white lens) for the flashing activity indicator.
 
@@ -108,7 +99,7 @@ Locate the holes for the LEDs. The symbol on the board marks the (-) cathode fla
 
 
 
-Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" code. 
+
 
 
 
