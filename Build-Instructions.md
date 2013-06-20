@@ -35,6 +35,13 @@ Repeat the process with the other resistors.
 The board should now look something like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02164.jpg?raw=true">
 
+
+
+
+
+
+
+
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins and trim the legs
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02167.jpg?raw=true">
 
