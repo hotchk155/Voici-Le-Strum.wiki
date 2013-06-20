@@ -45,8 +45,15 @@ The board should now look something like this
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins and trim the legs
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/DSC02167.JPG?raw=true">
 
-Add the rectifier diode D1 as shown
+Your board should now look like this
+
+
+Now lets add the 1N4148 small signal diodes (all sixteen of them!). Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
+The diodes have a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02171.jpg?raw=true">
+
+
+D1 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
 
 Now lets got on and solder some switches... we have a lot of these to get through (Thirty-seven!). Start by placing the top row of switches into their holes as shown. Press them firmly down to the board.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02172.jpg?raw=true">
@@ -98,14 +105,6 @@ Locate the holes for the LEDs. The symbol on the board marks the (-) cathode fla
 
 
 
-Your board should now look like this
-
-
-Now lets add the 1N4148 small signal diodes (all sixteen of them!). Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
-The diodes have a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
-
-
-* D3 is a larger rectifier diode in a black and silver package. The same principle applies for aligning and fitting it.
 
 
 Solder the four 100nF ceramic capacitors (C1, C2, C3, C4). These have a "104" code. 
