@@ -54,26 +54,36 @@ Turn the board over and place on a level surface so that the switches are pushed
 Hold up the board to check along the line of switches, making sure they are all straight and levelled to the board. If any are out of alignment, reheat the solder joints and adjust them.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02176.jpg?raw=true">
 
-Finally solder the remaining two pins of each switch in the first row. Do the same for the second and third rows, taking care to keep them aligned and flat to the board. Solder the five 100nF ceramic capacitors (C1, C2, C3, C4, C7) and the "mode" switch
+Finally solder the remaining two pins of each switch in the first row. Do the same for the second and third rows, taking care to keep them aligned and flat to the board. Solder the five 100nF ceramic capacitors (C1, C2, C3, C4, C7) and the "mode" switch (S27)
 
 Your board should now look like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02182.jpg?raw=true">
 
 Now we will solder on the LEDs. These parts have a polarity (meaning that they only work one way around) so we need to be careful to get this right. On each LED the LONG leg is the (+) terminal, called the ANODE. The shorter leg is the (-) terminal, called the CATHODE. The cathode is also marked with a "flat" on the edge of the domed lens, although this can sometimes be difficult to see.
-
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02185.jpg?raw=true">
 
 Locate the holes for the LEDs. The symbol on the board marks the (-) cathode flat edge. Please see the photo below for the polarity of each LED, noting that they are they are located the opposite way around to each other (one has + on the top, the other has + on the bottom). I recommend using the red LED for steady power indicator and the brighter blue LED (with the white lens) for the flashing activity indicator.
-
-
-
-<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02185.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02186.jpg?raw=true">
+
+The soldered LEDs should be nice and flush to the board as shown below
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02187.jpg?raw=true">
+
+Next we will deal with the two electrolytic capacitors (C5, C6). These are also polarised components and there are indicators to tell us which lead is which... once again the ANODE (+) is the longer leg. These capacitors also have a white stripe on the case which indicates the CATHODE (-) let
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02189.jpg?raw=true">
+
+The board clearly indicates the ANODE hole with a (+) symbol
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02191.jpg?raw=true">
+
+When the capacitors are soldered they should look like this...
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02194.jpg?raw=true">
+
+Next we will add the sockets for the integrated circuits (ICs). Your kit contains two sockets with 16 legs and one with 14 legs. Be careful not to accidentally solder the 14 pin socket into a 16 pin hole! The sockets have a "notch" in one end (marking "pin 1") and a similar indicator is printed on the circuit board as shown below
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02195.jpg?raw=true">
+
+When inserting the sockets into the holes on the board make sure you align the notch on the socket with the notch marked on the PCB symbol. I recommend soldering the sockets one at a time; insert the socket in the holes, invert the board and solder just two corner pins. Ensure the socket is flat on the board before soldering the remaining pins
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02200.jpg?raw=true">
+
+
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02203.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02204.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02206.jpg?raw=true">
