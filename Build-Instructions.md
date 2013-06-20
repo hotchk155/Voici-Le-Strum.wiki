@@ -35,6 +35,9 @@ Repeat the process with the other resistors.
 The board should now look something like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02164.jpg?raw=true">
 
+Now lets add the 1N4148 small signal diodes (all sixteen of them!). Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
+The diodes have a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/DSC02167.JPG?raw=true">
 
 
 
@@ -43,13 +46,11 @@ The board should now look something like this
 
 
 Next we'll solder the power switch. I recommend placing it in the holes and turning the board upside down on a flat surface so that the weight of the board holds the switch in place. Solder just the middle pin, turn the board back over and ensure the switch is flush to the board and parallel to the edge (if not, re-heat the joint while pressing the switch down to the board). Finally solder the remaining 2 pins and trim the legs
-<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/DSC02167.JPG?raw=true">
 
 Your board should now look like this
 
 
-Now lets add the 1N4148 small signal diodes (all sixteen of them!). Unlike resistors, diodes DO have a polarity and need to be soldered a specific way around. Both the diode and the symbol representing its location on the PCB show a thick line marking one end of the diode (the Cathode)
-The diodes have a tiny orange and black glass package. There is a black stripe on the cathode end which aligns with the stripe shown on the diode symbol on the board. Solder the diodes as you have resistors. Please note that diodes are a bit more heat sensitive than resistors - so don't cook them too long with the iron.
+
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02171.jpg?raw=true">
 
 
