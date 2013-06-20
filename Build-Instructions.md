@@ -116,11 +116,19 @@ Push the pin into the plastic holder
 Close up the little door and push the pin back a mm or so into the circular hole to lock the door in place
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02222.jpg?raw=true">
 
-
+Now strip back about 1cm of insulation from the other end of the wire, twist the strands together, tin them lightly with solder and trim back to about 0.5cm
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02223.jpg?raw=true">
+
+Insert the wire through the stylus hole and solder from the back, trimming the excess wire
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02224.jpg?raw=true">
+
+The next step is to add the battery holder. This fits to the rear of the board and does not quite fit flush to the back of the board due to the solder joints (but whats a mm between friends?) but we can improve matters by making sure we trim the solder joints nice and close in the marked area where the battery holder will be attached. Pass the legs of the battery holder through the holes in the PCB and loosely attach the screw (I only use a single screw to attach the battery holder in this project, in addition to the solder joints). Solder the connections and tighten the screw. Trim the solder joints.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02226.jpg?raw=true">
+
+Now we should have something a little like this
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02228.jpg?raw=true">
+
+Now lets insert the IC's into their sockets. Take care to align the notches in the IC case with the notch in the socket. This ensures we have our pin 1 in the correct location. Attach the four hex standoff pillars (short ones on the front edge, longer ones on the back) using the machine screws.
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02232.jpg?raw=true">
 
 
