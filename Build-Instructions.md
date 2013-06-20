@@ -98,23 +98,25 @@ Now our board should look a bit like this
 Lets get the bits together for the stylus
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02209.jpg?raw=true">
 
-Insert the wire through the hold in the 4mm connector pole and wrap it back around to get a good mechanical connection
+
 Strip about 1.5cm of insulation from the wire and twist the wire strands tightly together
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02211.jpg?raw=true">
+
+Insert the wire through the hole in the 4mm connector pole and wrap it back around to get a good mechanical connection
+<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02213.jpg?raw=true">
 
 Soldering the wire to the connector can be a challenge, since the connector is large and rapidly conducts the heat from the soldering iron tip away, so we can end up with solder blobs on the wire that are not attached to the connector. The way to do this is to get the connector really HOT. Make sure its on a heatproof surface and push the iron against the joint between the stranded wire and the connector, leave it there for 10-20 seconds until solder will happily melt at the interface and spread between the connector pin and the wire. Allow a decent amount of solder to form the joint then let the pin cool for several minutes (it has the heat capacity to REALLY burn your fingers if you pick it up when its still hot)
 
 When cool, align the wire with the pin
-<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02211.jpg?raw=true">
-
-Push the pin into the plastic holder
-<img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02213.jpg?raw=true">
-
-Close up the little door and push the pin back a mm or so into the circular hole to lock the door in place
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02218.jpg?raw=true">
 
-
+Push the pin into the plastic holder
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02220.jpg?raw=true">
+
+Close up the little door and push the pin back a mm or so into the circular hole to lock the door in place
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02222.jpg?raw=true">
+
+
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02223.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02224.jpg?raw=true">
 <img src="https://github.com/hotchk155/Voici-Le-Strum/blob/master/images/Dsc02226.jpg?raw=true">
