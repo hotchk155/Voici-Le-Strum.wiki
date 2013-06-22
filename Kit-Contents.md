@@ -1,4 +1,4 @@
-Here is what is in the basic LE STRUM kit, when illuminated by a nuclear fireball (sorry .. went a bit mad with brightness/contrast.. so its not such a good look after all)
+Here is what is in the basic LE STRUM kit, when illuminated by a nuclear fireball (sorry .. went a bit mad with brightness/contrast)
 <img src="https://raw.github.com/hotchk155/Voici-Le-Strum/master/images/Dsc02290.jpg">
 
 Here is what you should have in the "components" bag
