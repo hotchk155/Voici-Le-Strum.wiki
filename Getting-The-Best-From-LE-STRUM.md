@@ -6,6 +6,6 @@ If you are using any of the patches that enable "Organ Buttons", this will mean 
 
 For this to work effectively you really need to be able to route channels 1 and 2 to different sounds. If both channels are playing the same sound module (e.g. synth is on OMNI mode) it may not work very well.. more than likely the notes will be killing each other.
 
-Of course Organ Buttons can just be used to play chords at the press of a button, but to get the best of it you should configure your synth setup to play a different sound for each channel.
+Of course Organ Buttons can just be used to play chords at the press of a button, but to get the best of it you should configure your synth setup to play a different sound for each channel so you can also use the stylus pads.
 
 I hope you enjoy using LE STRUM!
