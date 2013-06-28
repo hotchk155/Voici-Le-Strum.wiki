@@ -43,3 +43,6 @@ To break out the MIDI connection only 2 wires are needed. These go to pins 4 and
 
 ##Connection Points
 <img src="https://raw.github.com/hotchk155/Voici-Le-Strum/master/images/mod_tips.png">
+
+Here is my first strum controller, on stripboard. Granddaddy of LE STRUM. Notice the strings.
+<img src="http://4.bp.blogspot.com/_rn0sSfRNtpI/S5JHOJWTIpI/AAAAAAAABJs/9lLsIwhxCUY/s1600/P3068960.JPG">
