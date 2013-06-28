@@ -16,3 +16,16 @@ Replacing the pads is simple. Just wire your 16 replacement strings/pads to the 
 
 If you wanted to, you could use switches, or any type of switching arrangement in place of a stylus/pad, although this might lose you the "strum". 
 
+You might also want to replace the chord buttons (and the mode button) with something bigger... Arcade buttons etc. just remember you'll need 37 of them!
+
+LE STRUM's 36 chord buttons are "normally open" momentary switches arranged in 12 x 3 matrix. The 12 colums are wired to the same output lines as the first 12 pads, and follow the same sequence. This means you can easily use the plated PCB holes below/above the first 12 pads to wire up your switches.
+
+To wire up a new switch matrix, arrange your 36 switches in 3 rows of 12. Wire one side of each column of 3 switches together, and wire the group to the appropriate strum pad hole.
+
+Now wire the other side of each switch in each row together. Your 3 output wires now need to be connected to the 3 scan rows of LE STRUMs keyboard. If you already have the original swtiches fitted you can soldering to the existing solder connections to the right of the buttons in column "B" (i.e. the solder connections closest to the maj/min/7th labels on the PCB). If you did not solder the original switches you can simply solder to the appropriate holes of S12/S24/S36. Use the holes closest to the edge of the board. You can use either top or bottom hole, they are connected.
+
+For the MODE switch you will need to connect directly to the existing switch connections or the PCB holes for S37 (if the switch is not fitted). Use the top-right and bottom-right holes.
+
+If you want to bring out the LEDs, you will need to connect directly to the LED holes or solder connections.
+
+To break out the MIDI connection only 2 wires are needed. These go to pins 4 and 5 of the MIDI connector on the PCB.
