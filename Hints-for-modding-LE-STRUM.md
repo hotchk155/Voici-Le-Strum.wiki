@@ -1,6 +1,6 @@
-LE STRUM is a pretty small device, at less than 10cm across, so the components and control surfaces are pretty much packed in there and might be rather fiddly for performance use. However LE STRUM is also designed to be hackable, so there are various ways in which you can add your own control surfaces or enhance the existing ones.
+LE STRUM is a pretty small device, on account of keeping it affordable. However, at less than 10cm across the components and control surfaces are pretty much packed into the PCB there and it may be rather fiddly for performance use. 
 
-Here are some tips
+However LE STRUM is also designed to be hackable, so there are various ways in which you can add your own control surfaces or enhance the existing ones. Here are some tips
 
 There are plated holes in the PCB above and below each strum pad. The original PCB design did not have the pads made from PCB track, so it was neccessary to solder a length of bare wire between each pair of holes to make "strings" to strum against.
 
