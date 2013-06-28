@@ -1,3 +1,4 @@
+Parts List
 * R1, R2 - 220R resistor (x2)
 * R4, R8 - 1K resistor (x2)
 * R3, R5, R6, R7 - 10K resistor (x4)
@@ -15,11 +16,13 @@
 * ICSP - 6 way SIL pin header (only needed for reprogramming firware using PICKit2 programmer)
 * BAT1 - PP3 Battery Box
 * STYLUS - 4mm Banana Plug on wire
-* LE STRUM PCB					
+* LE STRUM PCB
+* 20mm M3 Hex Standoff (x2)
+* 25mm M3 Hex Standoff (x2)
+* M3 x 8mm Machine Screw (x4)
 
-* Hardware		- 20mm M3 Hex Standoff (x2)
-* 			- 25mm M3 Hex Standoff (x2)
-* 			- M3 x 8mm Machine Screw (x4)
-					
+PCB Render (EAGLE)
 <img src="https://raw.github.com/hotchk155/Voici-Le-Strum/master/hardware/board_render.png">
+
+Schematic
 <img src="https://raw.github.com/hotchk155/Voici-Le-Strum/master/hardware/schematic_render.png">
