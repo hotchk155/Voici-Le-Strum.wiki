@@ -2,12 +2,14 @@ LE STRUM is a pretty small device, on account of keeping the PCB costs down. How
 
 The good news is that LE STRUM is designed to be hackable - there are various ways in which you can add your own control surfaces or enhance the existing ones.  I have received several questions about adding new control surfaces to LE STRUM, so here are my tips...
 
-##Adding Proper Strings
-There are plated holes in the PCB above and below each strum pad. The original PCB design did not have the pads made from PCB track, so it was neccessary to solder a length of bare wire between each pair of holes to make "strings" to strum against.
+If you transform your LE STRUM I'd love to see the result and will feature it on this wiki!
 
-You can still add your own strings if you like, they give a more tactile strum but can "catch" the stylus, so its really down to individual preference. If you do add strings, make sure that you use a reasonably heavy gauge wire (to stop it stretching or snapping) and draw it down very tight when you fit it (so it cannot bend and touch the pad next to it). I used 24swg tinned copper wire but something even a bit heavier might be good. You could even solder the wires to the pads along their length to keep them in place (I haven't tried this and dont know how it would feel). When strumming the wire, small flakes of metal dust can accumulate between the pads over time, so keep them clear to stop shorting.
+##Adding Strings
+There are plated holes in the PCB above and below each strum pad. You can use these to add your own "strings" by soldering wire between the pairs of holes. They give a more tactile strum but can "catch" the stylus a bit, so its really down to individual preference. 
 
-With a bit of ingenuity you could raise the strings above the PCB on some kind of "bridge" (notched to hold the strings in place). This might give LE STRUM more of the feel of a stringed instrument, like a little zither. Perhaps it would be better to use proper steel guitar strings as they will be less likely to snap than copper wire. Again I have not tried this myself, but be sure to let me know if you do it and I will feature your build here!
+If you do add strings, make sure that you use a reasonably heavy gauge wire (to stop it stretching or snapping) and draw it down very tight when you fit it (so it cannot bend and touch the pad next to it). I used 24swg tinned copper wire but something even a bit heavier might be good. You could even solder the wires to the pads along their length to keep them in place (I haven't tried this and dont know how it would feel). When strumming the wire, small flakes of metal dust can accumulate between the pads over time, so keep them clear to stop shorting.
+
+With a bit of ingenuity you could even raise the strings above the PCB on some kind of "bridge" (notched to hold the strings in place). This might give LE STRUM more of the feel of a stringed instrument, like a little zither. Perhaps it would be better to use proper steel guitar strings as they will be less likely to snap with over-enthusiatic strumming than copper wire. Again I have not tried this myself, but be sure to let me know if you do it and I will feature your build here!
 
 ##Alternative Strum Surface
 Why stop there.... you could replace the control surface completely; pads, buttons and stylus, and just fit the PCB inside some other body to make a more ergononomic performance instrument! To do this you need to know a bit about how the electronics work.
