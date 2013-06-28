@@ -5,3 +5,4 @@
 * [Build Instructions](https://github.com/hotchk155/Voici-Le-Strum/wiki/Build-Instructions)
 * [Getting The Best From LE STRUM](https://github.com/hotchk155/Voici-Le-Strum/wiki/Getting-The-Best-From-LE-STRUM)
 * [Quick Reference Card](https://github.com/hotchk155/Voici-Le-Strum/blob/master/docs/quick%20ref.pdf?raw=true)
+* [Hardware Information](https://github.com/hotchk155/Voici-Le-Strum/wiki/Hardware-Information)
