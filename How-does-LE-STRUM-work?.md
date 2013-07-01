@@ -11,3 +11,15 @@ Well, that's where all the other components come in, together with some little e
 A more efficient way is to make a keyboard "matrix" by connecting the switches into rows and columns. LE STRUM uses 12 columns and 3 rows (the switches are connected as they are laid out). Now we could, for example detect that the switch on column 5, row 2 is pressed because we would see an electrical connection made between column connection 5 and row connection 2. 
 
 With 15 wires (12 columns, 3 rows) we could read 36 buttons. We would need to create a firmware routine that can "scan" the matrix by perhaps switching the columns ON one at a time and reading back from the three rows. using 12 outputs and 3 inputs we can read the 36 button matrix, so this is already quite a lot better than using 36 inputs! (in fact if we were using this type of approach, a 6x6 matrix with 12 pins - 6 output and 6 inputs would be most efficient)
+
+However, that approach is still using more pins that we have spare, and still a pretty inefficient use of input/output pins. To improve things again we will add some extra components called "shift registers". There are two of these on LE STRUM - they are the little black boxes below the strum pad.
+
+To explain what a shift register does, lets imagine we have a type of display where black or white billiard balls show through a row of 8 little windows. We can show specific patterns of black and white windows by placing the balls behind the windows - lets assume we want to convey some information this way. Two methods we might use for assembling the sequence of 8 balls are
+- load all 8 balls directly into position by placing each ball directly behind its window
+- load the balls one at a time by inserting them behind the first window, shoving all the others up one position to the next window, until all 8 are in the correct place
+
+The first method is obviously simpler, but it needs direct access to all 8 window positions. In electronics terms this would be a "parallel load". If we talk about electrical ON and OFF values instead of coloured balls, and we think about setting them up from a microcontrollers, we would need 8 separate connections/pins to do this (Real components that work like this - for example a "line driver/buffer" - usually need additional connections to "latch" the new values and "reset" them)
+
+The second method is a "serial load". It takes more work and more time, but it is much more efficient in terms of the number of pins we need to drive this. At a minimum we just need one pin for "Serial Data" (i.e. the colour of the next ball) and another pin for "Clock" (we pulse this pin to do the "shove" of the values). With just these two pins we can load up all 8 windows. The downside is that it takes 8 times longer, but these things can run very fast indeed, up to tens of millions of "shoves" a second!
+
+What I just described is the action of a "serial in, parallel out"
