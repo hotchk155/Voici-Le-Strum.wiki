@@ -20,6 +20,16 @@ To explain what a shift register does, lets imagine we have a type of display wh
 
 The first method is obviously simpler, but it needs direct access to all 8 window positions. In electronics terms this would be a "parallel load". If we talk about electrical ON and OFF values instead of coloured balls, and we think about setting them up from a microcontrollers, we would need 8 separate connections/pins to do this (Real components that work like this - for example a "line driver/buffer" - usually need additional connections to "latch" the new values and "reset" them)
 
-The second method is a "serial load". It takes more work and more time, but it is much more efficient in terms of the number of pins we need to drive this. At a minimum we just need one pin for "Serial Data" (i.e. the colour of the next ball) and another pin for "Clock" (we pulse this pin to do the "shove" of the values). With just these two pins we can load up all 8 windows. The downside is that it takes 8 times longer, but these things can run very fast indeed, up to tens of millions of "shoves" a second!
+The second method is a "serial load". It takes more work and more time, but it is much more efficient in terms of the number of pins we need to drive this. At a minimum we just need one pin for "Serial Data" (i.e. the colour of the next ball) and another pin for "Clock" (we pulse this pin to do the "shove" of the values). With just these two pins we can load up all 8 windows. 
 
-What I just described is the action of a "serial in, parallel out"
+What I just described is the action of a "serial in, parallel out shift register" chip like the 74HC595s which are used on LE STRUM. These chips can be connected in a chain so the "overflow" (i.e. the ball which drops off the end of a full row when a new one is inserted) can be fed into the input of the next register. All shift registers in a chain can share the same clock, so with just 2 pins we can actually load any number of outputs! 
+The downside of a serial load is that it takes 8 times longer than the equivalent parallel load, but these chips can run very fast indeed, up to tens of millions of clock cycles/"shoves" a second!
+
+So back to our keyboard matrix... using a chain of two shift registers we can control 16 outputs. The first 12 outputs are fed to the 12 columns of our keyboard matrix and we can "scan" the matrix by moving a single ON value along the shift registers (i.e. one white ball is shoved along to each position). This ON value starts in the first column of switches, we read back from the three rows and we know if any of the switches in this column are pressed. Then we shove the ON value to column 2, read again, and so on. So now we can read 36 switches uses just 5 pins (2 outputs, 3 inputs)
+
+What about the stylus pads? there are 16 of those... assuming we will scan the pads like the keyboard (i.e. read back from the stylus) do we need to use another pair of shift registers? Well, no actually, we use the same ones! The stylus is effectively a fourth row of the keyboard matrix. So when our ON value is connected to keypad column 1, it is also connected to strum pad 1. Just like we can read back rows 1-3 of the switches, we can read back from the stylus to see if it is touching pad 1.
+
+The pair of shift registers gives a total 16 outputs, which are used for the 16 pads. The first 12 outputs are shared with the keyboard matrix. Now with 6 pins (2 outputs, 4 inputs) we are reading 36 switches and 16 pads!
+
+
+
