@@ -8,3 +8,4 @@
 * [Hardware Information](https://github.com/hotchk155/Voici-Le-Strum/wiki/Hardware-Information)
 * [Hints for modding LE STRUM](https://github.com/hotchk155/Voici-Le-Strum/wiki/Hints-for-modding-LE-STRUM)
 * [How it works](https://github.com/hotchk155/Voici-Le-Strum/wiki/How-does-LE-STRUM-work%3F)
+* [Source Code and EAGLE PCB Files](https://github.com/hotchk155/Voici-Le-Strum)
