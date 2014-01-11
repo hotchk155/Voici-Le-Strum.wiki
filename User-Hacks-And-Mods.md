@@ -9,5 +9,6 @@ width="240" height="180" border="10" /></a>
 <br>
 Lincoln Carlin made a nice autoharp enclosure for his Le Strum<br>
 <img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics4.JPG"><br>
-and Martin Sharrard
-<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics1.JPG">
+and Martin Sharrard added a custom strum pad and colour coded keycaps to get this smart build
+<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics1.JPG"><br>
+Drop me an email if you'd like me to add your build to the gallery!
