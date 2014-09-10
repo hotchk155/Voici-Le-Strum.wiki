@@ -11,7 +11,7 @@ Lincoln Carlin made a nice autoharp enclosure for his Le Strum<br>
 <img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics4.JPG"><br>
 and Martin Sharrard added a custom strum pad and colour coded keycaps to get this smart build
 <img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics1.JPG"><br>
-<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics5.JPG"><br>
-<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics6.JPG"><br>
-<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics7.JPG">
+<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics5.jpg"><br>
+<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics6.jpg"><br>
+<img src="https://raw2.github.com/hotchk155/Voici-Le-Strum/master/images/userpics7.jpg">
 Drop me an email if you'd like me to add your build to the gallery!
